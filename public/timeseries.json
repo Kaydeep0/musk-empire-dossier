@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T07:12:29Z",
+  "updated_at": "2026-11-28T16:45:47Z",
   "disclaimer": "Educational proxy. Yahoo daily + sync snapshots. Not investment advice.",
   "ipo_price": 135.0,
   "series": [
@@ -1585,7 +1585,7 @@
     },
     {
       "date": "2026-11-28",
-      "sync_ts": "2026-11-28T07:12:29Z",
+      "sync_ts": "2026-11-28T16:45:47Z",
       "spcx": 133.59,
       "tsla": 400.0,
       "net_worth_b": 1182.52,
@@ -1594,7 +1594,7 @@
       "cash_b": 39.98
     }
   ],
-  "live_sync_count": 963,
+  "live_sync_count": 964,
   "annotations": {
     "catalysts": [
       {
@@ -1657,7 +1657,7 @@
   },
   "latest": {
     "date": "2026-11-28",
-    "sync_ts": "2026-11-28T07:12:29Z",
+    "sync_ts": "2026-11-28T16:45:47Z",
     "spcx": 133.59,
     "tsla": 400.0,
     "net_worth_b": 1182.52,
