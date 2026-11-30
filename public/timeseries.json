@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T07:26:20Z",
+  "updated_at": "2026-11-30T21:02:41Z",
   "disclaimer": "Educational proxy. Yahoo daily + sync snapshots. Not investment advice.",
   "ipo_price": 135.0,
   "series": [
@@ -665,13 +665,13 @@
     },
     {
       "date": "2026-08-28",
-      "net_worth_b": 1196.96,
+      "sync_ts": "2026-08-28T20:07:38Z",
       "spcx": 141.5,
       "tsla": 348.75,
+      "net_worth_b": 1196.96,
       "spacex_stake_b": 909.37,
       "tesla_stake_b": 247.61,
-      "cash_b": 39.98,
-      "sync_ts": "2026-08-28T20:07:38Z"
+      "cash_b": 39.98
     },
     {
       "date": "2026-08-29",
@@ -695,13 +695,13 @@
     },
     {
       "date": "2026-08-31",
-      "net_worth_b": 1224.67,
+      "sync_ts": "2026-08-31T22:44:41Z",
       "spcx": 143.69,
       "tsla": 367.95,
+      "net_worth_b": 1224.67,
       "spacex_stake_b": 923.45,
       "tesla_stake_b": 261.24,
-      "cash_b": 39.98,
-      "sync_ts": "2026-08-31T22:44:41Z"
+      "cash_b": 39.98
     },
     {
       "date": "2026-09-01",
@@ -1605,16 +1605,16 @@
     },
     {
       "date": "2026-11-30",
-      "sync_ts": "2026-11-30T07:26:19Z",
-      "spcx": 133.59,
-      "tsla": 400.0,
-      "net_worth_b": 1182.52,
-      "spacex_stake_b": 858.54,
-      "tesla_stake_b": 284.0,
-      "cash_b": 39.98
+      "net_worth_b": 1220.1,
+      "spcx": 137.92,
+      "tsla": 413.73,
+      "spacex_stake_b": 886.37,
+      "tesla_stake_b": 293.75,
+      "cash_b": 39.98,
+      "sync_ts": "2026-11-30T21:02:40Z"
     }
   ],
-  "live_sync_count": 969,
+  "live_sync_count": 970,
   "annotations": {
     "catalysts": [
       {
@@ -1677,12 +1677,12 @@
   },
   "latest": {
     "date": "2026-11-30",
-    "sync_ts": "2026-11-30T07:26:19Z",
-    "spcx": 133.59,
-    "tsla": 400.0,
-    "net_worth_b": 1182.52,
-    "spacex_stake_b": 858.54,
-    "tesla_stake_b": 284.0,
-    "cash_b": 39.98
+    "net_worth_b": 1220.1,
+    "spcx": 137.92,
+    "tsla": 413.73,
+    "spacex_stake_b": 886.37,
+    "tesla_stake_b": 293.75,
+    "cash_b": 39.98,
+    "sync_ts": "2026-11-30T21:02:40Z"
   }
 }
