@@ -1,9 +1,10 @@
 # Live changelog
 
-**Last rebuilt:** 2026-12-01T10:33:22Z (UTC)
+**Last rebuilt:** 2026-12-02T10:35:04Z (UTC)
 
 - Latest Musk filing: [SCHEDULE 13G 2026-08-13](https://www.sec.gov/Archives/edgar/data/1494730/000110465926095936/xslSCHEDULE_13G_X02/primary_doc.xml)
 
+- `2026-12-02T10:30:35` **Tesla Inc** [DEFA14A](https://www.sec.gov/Archives/edgar/data/1318605/000110465926133427/tm267596d18_defa14a.htm) (2026-12-01)
 - `2026-11-24T04:42:08` **Tesla Inc** [DEFA14A](https://www.sec.gov/Archives/edgar/data/1318605/000110465926131169/tm267596d17_defa14a.htm) (2026-11-23)
 - `2026-11-20T23:51:13` **Tesla Inc** [DEFA14A](https://www.sec.gov/Archives/edgar/data/1318605/000110465926130698/tm267596d16_defa14a.htm) (2026-11-20)
 - `2026-11-20T06:38:28` **Tesla Inc** [DEFA14A](https://www.sec.gov/Archives/edgar/data/1318605/000110465926130227/tm267596d15_defa14a.htm) (2026-11-19)
@@ -15,7 +16,6 @@
 - `2026-11-07T00:00:24` **Tesla Inc** [DEFA14A](https://www.sec.gov/Archives/edgar/data/1318605/000110465926123945/tm267596d10_defa14a.htm) (2026-11-06)
 - `2026-11-03T03:23:01` **Tesla Inc** [DEFA14A](https://www.sec.gov/Archives/edgar/data/1318605/000110465926121458/tm267596d9_defa14a.htm) (2026-11-02)
 - `2026-10-29T23:51:49` **Tesla Inc** [DEFA14A](https://www.sec.gov/Archives/edgar/data/1318605/000110465926120263/tm267596d8_defa14a.htm) (2026-10-29)
-- `2026-10-26T12:36:02` **Space Exploration Technologies (SpaceX)** [8-K](https://www.sec.gov/Archives/edgar/data/1181412/000110465926118614/tm2628247d1_8k.htm) (2026-10-26)
 
 ---
 
