@@ -45,7 +45,7 @@
         "count": 1
       }
     ],
-    "updated": "2026-12-02T10:35:04Z"
+    "updated": "2026-12-03T14:51:42Z"
   },
   "tesla": {
     "key": "tesla",
@@ -64,24 +64,24 @@
         "Megapack sales to SpaceX"
       ]
     },
-    "event_count": 45,
-    "last_event_date": "2026-12-01",
+    "event_count": 47,
+    "last_event_date": "2026-12-02",
     "last_event_summary": "Proxy additional materials",
     "themes": [
       {
         "tag": "debt_refi",
-        "count": 22
+        "count": 23
       },
       {
         "tag": "insider_trade",
-        "count": 22
+        "count": 23
       },
       {
         "tag": "supply",
-        "count": 22
+        "count": 23
       }
     ],
-    "updated": "2026-12-02T10:35:04Z"
+    "updated": "2026-12-03T14:51:42Z"
   },
   "twitter": {
     "key": "twitter",
@@ -110,7 +110,7 @@
         "count": 3
       }
     ],
-    "updated": "2026-12-02T10:35:04Z"
+    "updated": "2026-12-03T14:51:42Z"
   },
   "solarcity": {
     "key": "solarcity",
@@ -127,7 +127,7 @@
     "last_event_date": null,
     "last_event_summary": null,
     "themes": [],
-    "updated": "2026-12-02T10:35:04Z"
+    "updated": "2026-12-03T14:51:42Z"
   },
   "spacex": {
     "key": "spacex",
@@ -184,6 +184,6 @@
         "count": 2
       }
     ],
-    "updated": "2026-12-02T10:35:04Z"
+    "updated": "2026-12-03T14:51:42Z"
   }
 }
