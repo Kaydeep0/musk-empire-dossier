@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-04T08:55:46Z",
+  "updated_utc": "2026-12-04T18:53:16Z",
   "ticker": "SPCX",
   "ipo_price": 135.0,
   "ipo_date": "2026-06-13",
@@ -3262,10 +3262,10 @@
     },
     {
       "date": "2026-12-04",
-      "price": 138.74,
-      "volume": 68495000,
-      "pct_vs_ipo": 2.77,
-      "pct_vs_ath": -19.3,
+      "price": 131.99,
+      "volume": 48406418,
+      "pct_vs_ipo": -2.23,
+      "pct_vs_ath": -23.23,
       "ath_ref": 171.92,
       "float_pct": 9.72,
       "float_label": "First major lock-up unlock (~7% pool; float ~doubles)",

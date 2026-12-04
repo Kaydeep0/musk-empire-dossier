@@ -1,6 +1,10 @@
-🔴 Just in: Tesla dropped a new proxy. Read the dates.
+🔴 Just in: Tesla disclosed a ~$12B move.
 
 Map filing to next dated catalyst on the calendar before sizing risk.
+
+Key size disclosed: ~$12.0B.
+
+Items filed: Item 5: 07 Submission of Matters to a Vote of Security Holders.
 
 Demand vs supply (what actually moves the stock):.
 
@@ -10,11 +14,11 @@ Remainder lock-up release (180-day customary expiry).
 
 Pattern flagged: infrastructure before supply step.
 
-SPCX $137.5 (+2% vs IPO).
+SPCX $138.74 (+3% vs IPO).
 
 Source:
-Tesla Inc | DEFA14A | 2026-12-02
-https://www.sec.gov/Archives/edgar/data/1318605/000110465926133875/tm267596d19_defa14a.htm
+Tesla Inc | 8-K | 2026-12-04
+https://www.sec.gov/Archives/edgar/data/1318605/000162828026077324/tsla-20261203.htm
 
 Dossier: https://kaydeep0.github.io/musk-empire-dossier/
 
