@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-03T14:51:42Z",
+  "updated_at": "2026-12-04T08:55:51Z",
   "disclaimer": "Educational research memory. Not investment advice.",
   "site_url": "https://kaydeep0.github.io/musk-empire-dossier",
   "synthesis": {
-    "updated_at": "2026-12-03T14:51:42Z",
+    "updated_at": "2026-12-04T08:55:51Z",
     "disclaimer": "Educational research memory. Not investment advice.",
-    "narrative": "As of 2026-12-03, the memory agent tracks 260 events across 5 entities (Musk, SPCX, Tesla, and related vehicles). Confirmed patterns: Debt travels across vehicles; Payday is the sale (TSLA); Debt print \u2260 equity exit. Emerging now: Infrastructure before supply step; Repeatable empire loop. On watch: Supply staircase H1 2026-27. SPCX last signal (2027-09-02): Goldman bridge maturity cliff (~$11.4B remaining). Musk ledger focus: TSLA Form 4 sales ~$40B cumulative; SPCX locked until 2027-06-16.",
+    "narrative": "As of 2026-12-04, the memory agent tracks 261 events across 5 entities (Musk, SPCX, Tesla, and related vehicles). Confirmed patterns: Debt travels across vehicles; Payday is the sale (TSLA); Debt print \u2260 equity exit. Emerging now: Infrastructure before supply step; Repeatable empire loop. On watch: Supply staircase H1 2026-27. SPCX last signal (2027-09-02): Goldman bridge maturity cliff (~$11.4B remaining). Musk ledger focus: TSLA Form 4 sales ~$40B cumulative; SPCX locked until 2027-06-16.",
     "recent_events": [
       {
         "date": "2027-09-02",
@@ -56,6 +56,12 @@
         "type": "catalyst"
       },
       {
+        "date": "2026-12-04",
+        "entity": "Portfolio proxy",
+        "headline": "SPCX $138.74 TSLA $424.76 NW $1233.2B",
+        "type": "market_sync"
+      },
+      {
         "date": "2026-12-03",
         "entity": "Portfolio proxy",
         "headline": "SPCX $139.77 TSLA $424.3 NW $1239.49B",
@@ -72,17 +78,11 @@
         "entity": "Tesla Inc",
         "headline": "Material event (DEFA14A)",
         "type": "filing_brief"
-      },
-      {
-        "date": "2026-12-02",
-        "entity": "Tesla Inc",
-        "headline": "Proxy additional materials",
-        "type": "sec_alert"
       }
     ],
     "pattern_count": 6,
     "entity_count": 5,
-    "event_count": 260
+    "event_count": 261
   },
   "patterns": [
     {
@@ -455,6 +455,18 @@
         "catalyst",
         "catalyst",
         "H5 supply step"
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "entity_key": "portfolio",
+      "entity": "Portfolio proxy",
+      "type": "market_sync",
+      "headline": "SPCX $138.74 TSLA $424.76 NW $1233.2B",
+      "url": null,
+      "tags": [
+        "market",
+        "timeseries"
       ]
     },
     {
@@ -1277,19 +1289,6 @@
       "tags": [
         "market",
         "timeseries"
-      ]
-    },
-    {
-      "date": "2026-10-22",
-      "entity_key": "tesla",
-      "entity": "Tesla Inc",
-      "type": "filing_brief",
-      "headline": "Operating results or guidance",
-      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066775/tsla-20260930.htm",
-      "tags": [
-        "debt_refi",
-        "insider_trade",
-        "supply"
       ]
     }
   ]
