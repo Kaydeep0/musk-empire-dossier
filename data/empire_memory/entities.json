@@ -45,7 +45,7 @@
         "count": 1
       }
     ],
-    "updated": "2026-12-04T18:53:15Z"
+    "updated": "2026-12-05T02:23:35Z"
   },
   "tesla": {
     "key": "tesla",
@@ -81,7 +81,7 @@
         "count": 24
       }
     ],
-    "updated": "2026-12-04T18:53:15Z"
+    "updated": "2026-12-05T02:23:35Z"
   },
   "twitter": {
     "key": "twitter",
@@ -110,7 +110,7 @@
         "count": 3
       }
     ],
-    "updated": "2026-12-04T18:53:15Z"
+    "updated": "2026-12-05T02:23:35Z"
   },
   "solarcity": {
     "key": "solarcity",
@@ -127,7 +127,7 @@
     "last_event_date": null,
     "last_event_summary": null,
     "themes": [],
-    "updated": "2026-12-04T18:53:15Z"
+    "updated": "2026-12-05T02:23:35Z"
   },
   "spacex": {
     "key": "spacex",
@@ -147,13 +147,13 @@
         "Valor leases"
       ]
     },
-    "event_count": 39,
+    "event_count": 41,
     "last_event_date": "2027-09-02",
     "last_event_summary": "Goldman bridge maturity cliff (~$11.4B remaining)",
     "themes": [
       {
         "tag": "supply",
-        "count": 23
+        "count": 24
       },
       {
         "tag": "catalyst",
@@ -161,7 +161,7 @@
       },
       {
         "tag": "debt_refi",
-        "count": 10
+        "count": 11
       },
       {
         "tag": "bond_offering",
@@ -184,6 +184,6 @@
         "count": 2
       }
     ],
-    "updated": "2026-12-04T18:53:15Z"
+    "updated": "2026-12-05T02:23:35Z"
   }
 }

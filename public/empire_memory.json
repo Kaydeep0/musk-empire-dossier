@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-04T18:53:15Z",
+  "updated_at": "2026-12-05T02:23:35Z",
   "disclaimer": "Educational research memory. Not investment advice.",
   "site_url": "https://kaydeep0.github.io/musk-empire-dossier",
   "synthesis": {
-    "updated_at": "2026-12-04T18:53:15Z",
+    "updated_at": "2026-12-05T02:23:35Z",
     "disclaimer": "Educational research memory. Not investment advice.",
-    "narrative": "As of 2026-12-04, the memory agent tracks 263 events across 5 entities (Musk, SPCX, Tesla, and related vehicles). Confirmed patterns: Debt travels across vehicles; Payday is the sale (TSLA); Debt print \u2260 equity exit. Emerging now: Infrastructure before supply step; Repeatable empire loop. On watch: Supply staircase H1 2026-27. SPCX last signal (2027-09-02): Goldman bridge maturity cliff (~$11.4B remaining). Musk ledger focus: TSLA Form 4 sales ~$40B cumulative; SPCX locked until 2027-06-16.",
+    "narrative": "As of 2026-12-05, the memory agent tracks 266 events across 5 entities (Musk, SPCX, Tesla, and related vehicles). Confirmed patterns: Debt travels across vehicles; Payday is the sale (TSLA); Debt print \u2260 equity exit. Emerging now: Infrastructure before supply step; Repeatable empire loop. On watch: Supply staircase H1 2026-27. SPCX last signal (2027-09-02): Goldman bridge maturity cliff (~$11.4B remaining). Musk ledger focus: TSLA Form 4 sales ~$40B cumulative; SPCX locked until 2027-06-16.",
     "recent_events": [
       {
         "date": "2027-09-02",
@@ -56,6 +56,12 @@
         "type": "catalyst"
       },
       {
+        "date": "2026-12-05",
+        "entity": "Portfolio proxy",
+        "headline": "SPCX $138.74 TSLA $424.76 NW $1233.2B",
+        "type": "market_sync"
+      },
+      {
         "date": "2026-12-04",
         "entity": "Portfolio proxy",
         "headline": "SPCX $138.74 TSLA $424.76 NW $1233.2B",
@@ -72,17 +78,11 @@
         "entity": "Tesla Inc",
         "headline": "Material event report",
         "type": "sec_alert"
-      },
-      {
-        "date": "2026-12-03",
-        "entity": "Portfolio proxy",
-        "headline": "SPCX $139.77 TSLA $424.3 NW $1239.49B",
-        "type": "market_sync"
       }
     ],
     "pattern_count": 6,
     "entity_count": 5,
-    "event_count": 263
+    "event_count": 266
   },
   "patterns": [
     {
@@ -92,8 +92,8 @@
       "hypothesis": "H12",
       "summary": "7 dated steps from Twitter LBO through X/xAI to SpaceX bridge and refi. Leverage migrates via common-control combinations, not clean paydown at each step.",
       "entities": [
-        "twitter",
-        "spacex"
+        "spacex",
+        "twitter"
       ],
       "evidence_ids": [
         "debt-2023-04-01-twitter",
@@ -311,13 +311,13 @@
           "Valor leases"
         ]
       },
-      "event_count": 39,
+      "event_count": 41,
       "last_event_date": "2027-09-02",
       "last_event_summary": "Goldman bridge maturity cliff (~$11.4B remaining)",
       "themes": [
         {
           "tag": "supply",
-          "count": 23
+          "count": 24
         },
         {
           "tag": "catalyst",
@@ -325,7 +325,7 @@
         },
         {
           "tag": "debt_refi",
-          "count": 10
+          "count": 11
         },
         {
           "tag": "bond_offering",
@@ -458,6 +458,18 @@
       ]
     },
     {
+      "date": "2026-12-05",
+      "entity_key": "portfolio",
+      "entity": "Portfolio proxy",
+      "type": "market_sync",
+      "headline": "SPCX $138.74 TSLA $424.76 NW $1233.2B",
+      "url": null,
+      "tags": [
+        "market",
+        "timeseries"
+      ]
+    },
+    {
       "date": "2026-12-04",
       "entity_key": "portfolio",
       "entity": "Portfolio proxy",
@@ -489,6 +501,27 @@
       "type": "sec_alert",
       "headline": "Material event report",
       "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026077324/tsla-20261203.htm",
+      "tags": null
+    },
+    {
+      "date": "2026-12-04",
+      "entity_key": "spacex",
+      "entity": "Space Exploration Technologies (SpaceX)",
+      "type": "filing_brief",
+      "headline": "Material event (8-K)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026077444/spcx-20261201.htm",
+      "tags": [
+        "debt_refi",
+        "supply"
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "entity_key": "spacex",
+      "entity": "Space Exploration Technologies (SpaceX)",
+      "type": "sec_alert",
+      "headline": "Material event report",
+      "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026077444/spcx-20261201.htm",
       "tags": null
     },
     {
@@ -1254,39 +1287,6 @@
       "tags": [
         "debt_refi",
         "supply"
-      ]
-    },
-    {
-      "date": "2026-10-26",
-      "entity_key": "spacex",
-      "entity": "Space Exploration Technologies (SpaceX)",
-      "type": "sec_alert",
-      "headline": "Material event report",
-      "url": "https://www.sec.gov/Archives/edgar/data/1181412/000110465926118614/tm2628247d1_8k.htm",
-      "tags": null
-    },
-    {
-      "date": "2026-10-25",
-      "entity_key": "portfolio",
-      "entity": "Portfolio proxy",
-      "type": "market_sync",
-      "headline": "SPCX $147.49 TSLA $372.22 NW $1252.13B",
-      "url": null,
-      "tags": [
-        "market",
-        "timeseries"
-      ]
-    },
-    {
-      "date": "2026-10-24",
-      "entity_key": "portfolio",
-      "entity": "Portfolio proxy",
-      "type": "market_sync",
-      "headline": "SPCX $144.75 TSLA $374.58 NW $1236.19B",
-      "url": null,
-      "tags": [
-        "market",
-        "timeseries"
       ]
     }
   ]
