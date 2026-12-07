@@ -1,5 +1,5 @@
 {
-  "as_of_utc": "2026-12-06T21:43:30Z",
+  "as_of_utc": "2026-12-07T03:11:51Z",
   "refresh_note": "Updated each sync (~30 min via GitHub Actions). Yahoo data is delayed, not tick-by-tick.",
   "net_worth_proxy_usd_b": 1179.92,
   "components_usd_b": {

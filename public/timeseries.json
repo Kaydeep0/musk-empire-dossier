@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T21:43:30Z",
+  "updated_at": "2026-12-07T03:11:51Z",
   "disclaimer": "Educational proxy. Yahoo daily + sync snapshots. Not investment advice.",
   "ipo_price": 135.0,
   "series": [
@@ -1672,9 +1672,19 @@
       "spacex_stake_b": 848.38,
       "tesla_stake_b": 291.56,
       "cash_b": 39.98
+    },
+    {
+      "date": "2026-12-07",
+      "sync_ts": "2026-12-07T03:11:51Z",
+      "spcx": 132.01,
+      "tsla": 410.65,
+      "net_worth_b": 1179.92,
+      "spacex_stake_b": 848.38,
+      "tesla_stake_b": 291.56,
+      "cash_b": 39.98
     }
   ],
-  "live_sync_count": 981,
+  "live_sync_count": 982,
   "annotations": {
     "catalysts": [
       {
@@ -1736,8 +1746,8 @@
     ]
   },
   "latest": {
-    "date": "2026-12-06",
-    "sync_ts": "2026-12-06T21:43:30Z",
+    "date": "2026-12-07",
+    "sync_ts": "2026-12-07T03:11:51Z",
     "spcx": 132.01,
     "tsla": 410.65,
     "net_worth_b": 1179.92,
