@@ -35,6 +35,38 @@
       ],
       "status": "watching",
       "created": "2026-12-05T02:21:04Z"
+    },
+    {
+      "lane": "spacex",
+      "accession": "0001628280-26-077534",
+      "entity": "Space Exploration Technologies (SpaceX)",
+      "form": "8-K",
+      "filed": "2026-12-07",
+      "headline": "Material event (8-K)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026077534/spcx-20261207.htm",
+      "settlement": "",
+      "expect": [
+        "Next supply step on material dates calendar (Aug 20 unlock)"
+      ],
+      "checks": [
+        {
+          "kind": "d+1",
+          "due": "2026-12-08",
+          "sent": false
+        },
+        {
+          "kind": "d+3",
+          "due": "2026-12-10",
+          "sent": false
+        },
+        {
+          "kind": "d+7",
+          "due": "2026-12-14",
+          "sent": false
+        }
+      ],
+      "status": "watching",
+      "created": "2026-12-07T14:55:20Z"
     }
   ],
   "closed": [

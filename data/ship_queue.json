@@ -1,6 +1,36 @@
 {
-  "updated": "2026-12-05T02:21:04Z",
+  "updated": "2026-12-07T14:55:20Z",
   "items": [
+    {
+      "id": "0001628280-26-077534",
+      "status": "draft",
+      "accession": "0001628280-26-077534",
+      "entity": "Space Exploration Technologies (SpaceX)",
+      "form": "8-K",
+      "filing_date": "2026-12-07",
+      "created_utc": "2026-12-07T14:55:20Z",
+      "linkedin_post": "\ud83d\udd34 Just in: SpaceX disclosed a ~$12B move.\n\nMap filing to next dated catalyst on the calendar before sizing risk.\n\nKey size disclosed: ~$12.0B.\n\nItems filed: Item 8: 01 Other Events.\n\nDemand vs supply (what actually moves the stock):.\n\nNext dated catalyst: 2026-12-08.\n\nRemainder lock-up release (180-day customary expiry).\n\nPattern flagged: infrastructure before supply step.\n\nSPCX $132.01 (-2% vs IPO).\n\nSource:\nSpace Exploration Technologies (SpaceX) | 8-K | 2026-12-07\nhttps://www.sec.gov/Archives/edgar/data/1181412/000162828026077534/spcx-20261207.htm\n\nDossier: https://kaydeep0.github.io/musk-empire-dossier/\n\nEducational only. Not investment advice.",
+      "brief_headline": "Material event (8-K)",
+      "public_actions": [
+        "linkedin"
+      ],
+      "approve_hint": "Copy LinkedIn block to post if approved. Reply SKIP to discard."
+    },
+    {
+      "id": "0001628280-26-077532",
+      "status": "draft",
+      "accession": "0001628280-26-077532",
+      "entity": "Tesla Inc",
+      "form": "8-K",
+      "filing_date": "2026-12-07",
+      "created_utc": "2026-12-07T14:55:18Z",
+      "linkedin_post": "\ud83d\udd34 Just in: Tesla disclosed a ~$12B move.\n\nMap filing to next dated catalyst on the calendar before sizing risk.\n\nKey size disclosed: ~$12.0B.\n\nItems filed: Item 8: 01 Other Events.\n\nDemand vs supply (what actually moves the stock):.\n\nNext dated catalyst: 2026-12-08.\n\nRemainder lock-up release (180-day customary expiry).\n\nPattern flagged: infrastructure before supply step.\n\nSPCX $132.01 (-2% vs IPO).\n\nSource:\nTesla Inc | 8-K | 2026-12-07\nhttps://www.sec.gov/Archives/edgar/data/1318605/000162828026077532/tsla-20261207.htm\n\nDossier: https://kaydeep0.github.io/musk-empire-dossier/\n\nEducational only. Not investment advice.",
+      "brief_headline": "Material event (8-K)",
+      "public_actions": [
+        "linkedin"
+      ],
+      "approve_hint": "Copy LinkedIn block to post if approved. Reply SKIP to discard."
+    },
     {
       "id": "0001628280-26-077444",
       "status": "draft",
@@ -265,36 +295,6 @@
       "linkedin_post": null,
       "brief_headline": "Operating results or guidance",
       "public_actions": [],
-      "approve_hint": "Copy LinkedIn block to post if approved. Reply SKIP to discard."
-    },
-    {
-      "id": "0001628280-26-066738",
-      "status": "draft",
-      "accession": "0001628280-26-066738",
-      "entity": "Tesla Inc",
-      "form": "8-K",
-      "filing_date": "2026-10-21",
-      "created_utc": "2026-10-21T21:27:00Z",
-      "linkedin_post": "\ud83d\udd34 Just in: Tesla disclosed a ~$12B move.\n\nMap filing to next dated catalyst on the calendar before sizing risk.\n\nKey size disclosed: ~$12.0B.\n\nItems filed: Item 2: 02 Results of Operations and Financial Condition; Item 2: 02 of Form 8-K, \"Results of Operations and Financial Condition\" and shall not be deemed \"filed\" for purposes of Section; Item 9: 01 Financial Statements and Exhibits.\n\nDemand vs supply (what actually moves the stock):.\n\nNext dated catalyst: 2026-12-08.\n\nRemainder lock-up release (180-day customary expiry).\n\nPattern flagged: infrastructure before supply step.\n\nSPCX $162.46 (+20% vs IPO).\n\nSource:\nTesla Inc | 8-K | 2026-10-21\nhttps://www.sec.gov/Archives/edgar/data/1318605/000162828026066738/tsla-20261021.htm\n\nDossier: https://kaydeep0.github.io/musk-empire-dossier/\n\nEducational only. Not investment advice.",
-      "brief_headline": "Operating results or guidance",
-      "public_actions": [
-        "linkedin"
-      ],
-      "approve_hint": "Copy LinkedIn block to post if approved. Reply SKIP to discard."
-    },
-    {
-      "id": "0001628280-26-066482",
-      "status": "draft",
-      "accession": "0001628280-26-066482",
-      "entity": "Space Exploration Technologies (SpaceX)",
-      "form": "8-K",
-      "filing_date": "2026-10-20",
-      "created_utc": "2026-10-20T23:04:05Z",
-      "linkedin_post": "\ud83d\udd34 Just in: SpaceX disclosed a ~$12B move.\n\nMap filing to next dated catalyst on the calendar before sizing risk.\n\nKey size disclosed: ~$12.0B.\n\nItems filed: Item 2.02: Results of Operations and Financial Condition; Item 2: 02, including Exhibit 99; Item 9.01: Financial Statements and Exhibits.\n\nDemand vs supply (what actually moves the stock):.\n\nNext dated catalyst: 2026-12-08.\n\nRemainder lock-up release (180-day customary expiry).\n\nPattern flagged: infrastructure before supply step.\n\nSPCX $147.93 (+10% vs IPO).\n\nSource:\nSpace Exploration Technologies (SpaceX) | 8-K | 2026-10-20\nhttps://www.sec.gov/Archives/edgar/data/1181412/000162828026066482/spcx-20261020.htm\n\nDossier: https://kaydeep0.github.io/musk-empire-dossier/\n\nEducational only. Not investment advice.",
-      "brief_headline": "Operating results or guidance",
-      "public_actions": [
-        "linkedin"
-      ],
       "approve_hint": "Copy LinkedIn block to post if approved. Reply SKIP to discard."
     }
   ]

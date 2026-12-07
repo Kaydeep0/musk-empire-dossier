@@ -2,15 +2,24 @@
   "cik": "0001318605",
   "issuer": "Tesla Inc (TSLA)",
   "latest_material": {
-    "accession": "0001628280-26-077324",
-    "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026077324/tsla-20261203.htm",
-    "filing_date": "2026-12-04",
+    "accession": "0001628280-26-077532",
+    "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026077532/tsla-20261207.htm",
+    "filing_date": "2026-12-07",
     "form": "8-K",
     "basis": "b",
-    "compensation": true,
-    "headline": "8-K \u00b7 CEO comp"
+    "cross_entity": true,
+    "headline": "8-K \u00b7 cross-entity (SpaceX/xAI/Megapack)"
   },
   "events": [
+    {
+      "accession": "0001628280-26-077532",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026077532/tsla-20261207.htm",
+      "filing_date": "2026-12-07",
+      "form": "8-K",
+      "basis": "b",
+      "cross_entity": true,
+      "headline": "8-K \u00b7 cross-entity (SpaceX/xAI/Megapack)"
+    },
     {
       "accession": "0001628280-26-077324",
       "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026077324/tsla-20261203.htm",
@@ -138,16 +147,6 @@
       "compensation": true,
       "cross_entity": true,
       "headline": "10-Q \u00b7 cross-entity (SpaceX/xAI/Megapack) \u00b7 related-party \u00b7 CEO comp"
-    },
-    {
-      "accession": "0001104659-26-116948",
-      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000110465926116948/tm267596d7_defa14a.htm",
-      "filing_date": "2026-10-19",
-      "form": "DEFA14A",
-      "basis": "b",
-      "compensation": true,
-      "cross_entity": true,
-      "headline": "DEFA14A \u00b7 cross-entity (SpaceX/xAI/Megapack) \u00b7 CEO comp"
     }
   ]
 }

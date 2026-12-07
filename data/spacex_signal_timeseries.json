@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-07T03:11:52Z",
+  "updated_utc": "2026-12-07T14:57:29Z",
   "ticker": "SPCX",
   "ipo_price": 135.0,
   "ipo_date": "2026-06-13",
@@ -3322,10 +3322,10 @@
     },
     {
       "date": "2026-12-07",
-      "price": 132.01,
-      "volume": 71082300,
-      "pct_vs_ipo": -2.21,
-      "pct_vs_ath": -23.21,
+      "price": 131.99,
+      "volume": 29707268,
+      "pct_vs_ipo": -2.23,
+      "pct_vs_ath": -23.23,
       "ath_ref": 171.92,
       "float_pct": 9.72,
       "float_label": "First major lock-up unlock (~7% pool; float ~doubles)",
@@ -3336,9 +3336,24 @@
       "next_unlock_float_pct": 15.0,
       "days_to_next_unlock": 1,
       "inventory_freeing_today": false,
-      "sec_event_count": 0,
-      "sec_events": [],
-      "sec_headline": null
+      "sec_event_count": 2,
+      "sec_events": [
+        {
+          "kind": "spacex_8k",
+          "form": "8-K",
+          "label": "Latest SpaceX 8-K",
+          "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026077534/spcx-20261207.htm",
+          "accession": "0001628280-26-077534"
+        },
+        {
+          "kind": "alert",
+          "form": "8-K",
+          "label": "Material event report",
+          "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026077534/spcx-20261207.htm",
+          "entity": "Space Exploration Technologies (SpaceX)"
+        }
+      ],
+      "sec_headline": "Latest SpaceX 8-K"
     }
   ]
 }
