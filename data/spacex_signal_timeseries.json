@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-07T14:57:29Z",
+  "updated_utc": "2026-12-08T04:55:08Z",
   "ticker": "SPCX",
   "ipo_price": 135.0,
   "ipo_date": "2026-06-13",
@@ -3354,6 +3354,34 @@
         }
       ],
       "sec_headline": "Latest SpaceX 8-K"
+    },
+    {
+      "date": "2026-12-08",
+      "price": 128.2,
+      "volume": 84370000,
+      "pct_vs_ipo": -5.04,
+      "pct_vs_ath": -25.43,
+      "ath_ref": 171.92,
+      "float_pct": 15.0,
+      "float_label": "Remainder 180-day lock-up release (est. cumulative float)",
+      "float_step_date": "2026-12-08",
+      "float_estimate": true,
+      "next_unlock_date": "2027-06-16",
+      "next_unlock_label": "Musk block unlock (~6.4B shares, largest tranche; est. cumulative)",
+      "next_unlock_float_pct": 42.0,
+      "days_to_next_unlock": 190,
+      "inventory_freeing_today": true,
+      "sec_event_count": 1,
+      "sec_events": [
+        {
+          "kind": "calendar",
+          "form": "catalyst",
+          "label": "Remainder lock-up release (180-day customary expiry)",
+          "url": null,
+          "major": true
+        }
+      ],
+      "sec_headline": "Remainder lock-up release (180-day customary expiry)"
     }
   ]
 }
