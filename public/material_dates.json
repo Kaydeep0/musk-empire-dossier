@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T18:00:06Z",
+  "updated": "2026-12-09T03:36:15Z",
   "site": "https://kaydeep0.github.io/musk-empire-dossier/",
   "dates": [
     {
@@ -13,7 +13,7 @@
       "source": "SpaceX 8-K accession 0001628280-26-044489",
       "url": null,
       "accession": null,
-      "days_until": -169,
+      "days_until": -170,
       "status": "past",
       "context": {
         "what_it_is": "A pre-registered date for SpaceX from SEC docs or the dossier calendar.",
@@ -43,7 +43,7 @@
       "source": "SEC 8-K filed 2026-06-23",
       "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026044955/spcx-pricing8xk.htm",
       "accession": "0001628280-26-044955",
-      "days_until": -165,
+      "days_until": -166,
       "status": "past",
       "context": {
         "what_it_is": "The bond trade settles. Cash moves from buyers to the company. The notes become live debt on the balance sheet.",
@@ -76,7 +76,7 @@
       "source": "SPCX 424(b)(4) lock-up schedule; Spacexsec V5",
       "url": null,
       "accession": null,
-      "days_until": -110,
+      "days_until": -111,
       "status": "past",
       "context": {
         "what_it_is": "Shares that were restricted at IPO become free to trade. Tradable float expands; insiders and early holders may sell.",
@@ -109,7 +109,7 @@
       "source": "SPCX prospectus; distribution STRATEGY_360",
       "url": null,
       "accession": null,
-      "days_until": -97,
+      "days_until": -98,
       "status": "past",
       "context": {
         "what_it_is": "A contractual window tied to the Goldman bridge facility ends. Pricing or refi triggers tied to the stock price may no longer apply the same way.",
@@ -142,8 +142,8 @@
       "source": "SPCX 424(b)(4)",
       "url": null,
       "accession": null,
-      "days_until": 0,
-      "status": "soon",
+      "days_until": -1,
+      "status": "past",
       "context": {
         "what_it_is": "Shares that were restricted at IPO become free to trade. Tradable float expands; insiders and early holders may sell.",
         "why_it_matters": "Debt filings fix the balance sheet. Unlock dates change who can sell. This is a direct supply event: more shares can hit the tape even if the company does not issue new stock.",
@@ -175,7 +175,7 @@
       "source": "SPCX lock-up schedule",
       "url": null,
       "accession": null,
-      "days_until": 190,
+      "days_until": 189,
       "status": "future",
       "context": {
         "what_it_is": "The largest Musk-linked SPCX lock-up tranche becomes eligible to sell. This is the biggest single supply step on the calendar.",
@@ -208,7 +208,7 @@
       "source": "data/debt_chain.csv; SPCX filings",
       "url": null,
       "accession": null,
-      "days_until": 268,
+      "days_until": 267,
       "status": "future",
       "context": {
         "what_it_is": "A large debt facility comes due or must be refinanced. This is a balance-sheet cliff, not a share unlock.",
@@ -310,6 +310,32 @@
         "thesis_note": "H12 debt buys time; this is a timing hinge on the traveling-debt chain (H7)."
       },
       "assessed_at": "2026-09-03T03:53:19Z"
+    },
+    {
+      "date": "2026-12-08",
+      "entity": "SPCX",
+      "type": "catalyst",
+      "event": "Remainder lock-up release (180-day customary expiry)",
+      "hypothesis": "H5 supply step",
+      "grade": "watch",
+      "summary": "Unlock window active; need volume + Form 4 data over the next week.",
+      "metrics": {
+        "spcx_event_day": "2026-12-08",
+        "spcx_price_event": 133.42,
+        "spcx_price_now": 135.13,
+        "ipo_price": 135.0,
+        "pct_vs_ipo_event": -1.2,
+        "pct_vs_ipo": 0.1,
+        "change_1d_pct": 1.28,
+        "new_filings": []
+      },
+      "context": {
+        "what_it_is": "Shares that were restricted at IPO become free to trade. Tradable float expands; insiders and early holders may sell.",
+        "why_it_matters": "Debt filings fix the balance sheet. Unlock dates change who can sell. This is a direct supply event: more shares can hit the tape even if the company does not issue new stock.",
+        "what_to_watch": "Float change vs prospectus pool size, first-week volume, price reaction, and any Form 4 or 8-K confirming sales or transfers.",
+        "thesis_note": "Tests H5/H6: does scarcity premium survive when float roughly doubles?"
+      },
+      "assessed_at": "2026-12-09T03:36:14Z"
     }
   ]
 }

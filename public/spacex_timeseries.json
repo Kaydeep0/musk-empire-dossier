@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-08T18:00:07Z",
+  "updated_utc": "2026-12-09T03:36:08Z",
   "ticker": "SPCX",
   "ipo_price": 135.0,
   "ipo_date": "2026-06-13",
@@ -3382,6 +3382,26 @@
         }
       ],
       "sec_headline": "Remainder lock-up release (180-day customary expiry)"
+    },
+    {
+      "date": "2026-12-09",
+      "price": 135.13,
+      "volume": 79929300,
+      "pct_vs_ipo": 0.1,
+      "pct_vs_ath": -21.4,
+      "ath_ref": 171.92,
+      "float_pct": 15.0,
+      "float_label": "Remainder 180-day lock-up release (est. cumulative float)",
+      "float_step_date": "2026-12-08",
+      "float_estimate": true,
+      "next_unlock_date": "2027-06-16",
+      "next_unlock_label": "Musk block unlock (~6.4B shares, largest tranche; est. cumulative)",
+      "next_unlock_float_pct": 42.0,
+      "days_to_next_unlock": 189,
+      "inventory_freeing_today": false,
+      "sec_event_count": 0,
+      "sec_events": [],
+      "sec_headline": null
     }
   ]
 }
