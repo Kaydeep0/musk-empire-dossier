@@ -59,7 +59,9 @@
         {
           "kind": "d+3",
           "due": "2026-12-10",
-          "sent": false
+          "sent": true,
+          "note": "[SpaceX] Follow-up (d+3): no new filing yet since 2026-12-07 (Material event (8-K)).",
+          "checked_at": "2026-12-10T07:29:50Z"
         },
         {
           "kind": "d+7",
