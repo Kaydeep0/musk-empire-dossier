@@ -2,42 +2,6 @@
   "active": [
     {
       "lane": "spacex",
-      "accession": "0001628280-26-077444",
-      "entity": "Space Exploration Technologies (SpaceX)",
-      "form": "8-K",
-      "filed": "2026-12-04",
-      "headline": "Material event (8-K)",
-      "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026077444/spcx-20261201.htm",
-      "settlement": "",
-      "expect": [
-        "Next supply step on material dates calendar (Aug 20 unlock)"
-      ],
-      "checks": [
-        {
-          "kind": "d+1",
-          "due": "2026-12-05",
-          "sent": true,
-          "note": "[SpaceX] Follow-up (d+1): no new filing yet since 2026-12-04 (Material event (8-K)).",
-          "checked_at": "2026-12-05T02:23:35Z"
-        },
-        {
-          "kind": "d+3",
-          "due": "2026-12-07",
-          "sent": true,
-          "note": "[SpaceX] Follow-up (d+3): no new filing yet since 2026-12-04 (Material event (8-K)).",
-          "checked_at": "2026-12-07T03:11:58Z"
-        },
-        {
-          "kind": "d+7",
-          "due": "2026-12-11",
-          "sent": false
-        }
-      ],
-      "status": "watching",
-      "created": "2026-12-05T02:21:04Z"
-    },
-    {
-      "lane": "spacex",
       "accession": "0001628280-26-077534",
       "entity": "Space Exploration Technologies (SpaceX)",
       "form": "8-K",
@@ -416,6 +380,44 @@
       ],
       "status": "complete",
       "created": "2026-11-07T00:00:25Z"
+    },
+    {
+      "lane": "spacex",
+      "accession": "0001628280-26-077444",
+      "entity": "Space Exploration Technologies (SpaceX)",
+      "form": "8-K",
+      "filed": "2026-12-04",
+      "headline": "Material event (8-K)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026077444/spcx-20261201.htm",
+      "settlement": "",
+      "expect": [
+        "Next supply step on material dates calendar (Aug 20 unlock)"
+      ],
+      "checks": [
+        {
+          "kind": "d+1",
+          "due": "2026-12-05",
+          "sent": true,
+          "note": "[SpaceX] Follow-up (d+1): no new filing yet since 2026-12-04 (Material event (8-K)).",
+          "checked_at": "2026-12-05T02:23:35Z"
+        },
+        {
+          "kind": "d+3",
+          "due": "2026-12-07",
+          "sent": true,
+          "note": "[SpaceX] Follow-up (d+3): no new filing yet since 2026-12-04 (Material event (8-K)).",
+          "checked_at": "2026-12-07T03:11:58Z"
+        },
+        {
+          "kind": "d+7",
+          "due": "2026-12-11",
+          "sent": true,
+          "note": "[SpaceX] Follow-up (d+7): new 8-K 2026-12-07 after Material event (8-K). Material event report",
+          "checked_at": "2026-12-11T01:21:19Z"
+        }
+      ],
+      "status": "complete",
+      "created": "2026-12-05T02:21:04Z"
     }
   ]
 }
