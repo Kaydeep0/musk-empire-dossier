@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-11T17:55:25Z",
+  "updated_at": "2026-12-12T09:18:44Z",
   "disclaimer": "Educational research memory. Not investment advice.",
-  "narrative": "As of 2026-12-11, the memory agent tracks 276 events across 5 entities (Musk, SPCX, Tesla, and related vehicles). Confirmed patterns: Debt travels across vehicles; Payday is the sale (TSLA); Debt print \u2260 equity exit. Emerging now: Infrastructure before supply step; Repeatable empire loop. SPCX last signal (2027-09-02): Goldman bridge maturity cliff (~$11.4B remaining). Musk ledger focus: TSLA Form 4 sales ~$40B cumulative; SPCX locked until 2027-06-16.",
+  "narrative": "As of 2026-12-12, the memory agent tracks 277 events across 5 entities (Musk, SPCX, Tesla, and related vehicles). Confirmed patterns: Debt travels across vehicles; Payday is the sale (TSLA); Debt print \u2260 equity exit. Emerging now: Infrastructure before supply step; Repeatable empire loop. SPCX last signal (2027-09-02): Goldman bridge maturity cliff (~$11.4B remaining). Musk ledger focus: TSLA Form 4 sales ~$40B cumulative; SPCX locked until 2027-06-16.",
   "recent_events": [
     {
       "date": "2027-09-02",
@@ -40,6 +40,12 @@
       "type": "form4_aggregate"
     },
     {
+      "date": "2026-12-12",
+      "entity": "Portfolio proxy",
+      "headline": "SPCX $144.76 TSLA $349.17 NW $1218.21B",
+      "type": "market_sync"
+    },
+    {
       "date": "2026-12-11",
       "entity": "Portfolio proxy",
       "headline": "SPCX $137.98 TSLA $349.02 NW $1174.53B",
@@ -68,15 +74,9 @@
       "entity": "SPCX",
       "headline": "Remainder lock-up release (180-day customary expiry)",
       "type": "catalyst"
-    },
-    {
-      "date": "2026-12-08",
-      "entity": "Portfolio proxy",
-      "headline": "SPCX $128.2 TSLA $368.12 NW $1125.25B",
-      "type": "market_sync"
     }
   ],
   "pattern_count": 5,
   "entity_count": 5,
-  "event_count": 276
+  "event_count": 277
 }
