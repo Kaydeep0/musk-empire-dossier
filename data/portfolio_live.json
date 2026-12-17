@@ -1,11 +1,11 @@
 {
-  "as_of_utc": "2026-12-17T18:54:47Z",
+  "as_of_utc": "2026-12-17T23:30:40Z",
   "refresh_note": "Updated each sync (~30 min via GitHub Actions). Yahoo data is delayed, not tick-by-tick.",
-  "net_worth_proxy_usd_b": 1280.81,
+  "net_worth_proxy_usd_b": 1286.45,
   "components_usd_b": {
     "cash_realized_usd_b": 39.98,
-    "tesla_stake_usd_b": 267.64,
-    "spacex_stake_usd_b": 973.19
+    "tesla_stake_usd_b": 266.98,
+    "spacex_stake_usd_b": 979.49
   },
   "holdings": [
     {
@@ -13,9 +13,9 @@
       "ticker": "TSLA",
       "kind": "public",
       "shares": 710000000,
-      "price": 376.96,
-      "change_pct_1d": 3.69,
-      "value_usd_b": 267.64,
+      "price": 376.03,
+      "change_pct_1d": 3.43,
+      "value_usd_b": 266.98,
       "basis": "b+m",
       "note": "Beneficial shares from Form 4 anchor x live price"
     },
@@ -25,10 +25,10 @@
       "kind": "public",
       "musk_econ_pct": 0.36,
       "implied_shares": 6426666666,
-      "price": 151.43,
-      "change_pct_1d": 2.87,
-      "pct_vs_ipo": 12.17,
-      "value_usd_b": 973.19,
+      "price": 152.41,
+      "change_pct_1d": 3.53,
+      "pct_vs_ipo": 12.9,
+      "value_usd_b": 979.49,
       "value_at_ipo_usd_b": 867.6,
       "basis": "b+m",
       "note": "~36% econ x 17B total shares proxy at IPO"
