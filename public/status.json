@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T04:39:56Z",
+  "updated_at": "2026-12-19T11:46:03Z",
   "site_url": "https://kaydeep0.github.io/musk-empire-dossier/",
   "disclaimer": "Educational only. Not investment advice.",
   "latest_musk_filing": {
@@ -52,7 +52,7 @@
       "ath_price": 171.92,
       "ath_date": "2026-10-06",
       "pct_vs_ath": -10.42,
-      "as_of_utc": "2026-12-19T04:39:50Z",
+      "as_of_utc": "2026-12-19T11:45:58Z",
       "basis": "m",
       "source": "Yahoo Finance chart API (point-in-time; re-pull before citing)"
     },
@@ -114,7 +114,7 @@
     }
   },
   "portfolio": {
-    "as_of_utc": "2026-12-19T04:39:50Z",
+    "as_of_utc": "2026-12-19T11:45:58Z",
     "refresh_note": "Updated each sync (~30 min via GitHub Actions). Yahoo data is delayed, not tick-by-tick.",
     "net_worth_proxy_usd_b": 1308.95,
     "components_usd_b": {
@@ -1017,27 +1017,27 @@
     {
       "key": "musk",
       "tracked": 121,
-      "updated": "2026-12-19T04:38:22"
+      "updated": "2026-12-19T11:44:07"
     },
     {
       "key": "solarcity",
       "tracked": 66,
-      "updated": "2026-12-19T04:38:22"
+      "updated": "2026-12-19T11:44:08"
     },
     {
       "key": "spacex",
       "tracked": 71,
-      "updated": "2026-12-19T04:38:23"
+      "updated": "2026-12-19T11:44:08"
     },
     {
       "key": "tesla",
       "tracked": 146,
-      "updated": "2026-12-19T04:38:22"
+      "updated": "2026-12-19T11:44:07"
     },
     {
       "key": "twitter",
       "tracked": 38,
-      "updated": "2026-12-19T04:38:22"
+      "updated": "2026-12-19T11:44:07"
     }
   ],
   "registry": [
@@ -1670,7 +1670,7 @@
     }
   ],
   "timeseries": {
-    "updated_at": "2026-12-19T04:39:51Z",
+    "updated_at": "2026-12-19T11:45:58Z",
     "disclaimer": "Educational proxy. Yahoo daily + sync snapshots. Not investment advice.",
     "ipo_price": 135.0,
     "series": [
@@ -3466,7 +3466,7 @@
       },
       {
         "date": "2026-12-19",
-        "sync_ts": "2026-12-19T04:39:50Z",
+        "sync_ts": "2026-12-19T11:45:58Z",
         "spcx": 154.0,
         "tsla": 393.33,
         "net_worth_b": 1308.95,
@@ -3475,7 +3475,7 @@
         "cash_b": 39.98
       }
     ],
-    "live_sync_count": 1007,
+    "live_sync_count": 1008,
     "annotations": {
       "catalysts": [
         {
@@ -3538,7 +3538,7 @@
     },
     "latest": {
       "date": "2026-12-19",
-      "sync_ts": "2026-12-19T04:39:50Z",
+      "sync_ts": "2026-12-19T11:45:58Z",
       "spcx": 154.0,
       "tsla": 393.33,
       "net_worth_b": 1308.95,
@@ -3548,7 +3548,7 @@
     }
   },
   "spacex_unlock_series": {
-    "updated_utc": "2026-12-19T04:39:51Z",
+    "updated_utc": "2026-12-19T11:45:59Z",
     "ticker": "SPCX",
     "ipo_price": 135.0,
     "ipo_date": "2026-06-13",
@@ -7155,11 +7155,11 @@
     ]
   },
   "empire_memory": {
-    "updated_at": "2026-12-19T04:39:55Z",
+    "updated_at": "2026-12-19T11:46:03Z",
     "disclaimer": "Educational research memory. Not investment advice.",
     "site_url": "https://kaydeep0.github.io/musk-empire-dossier",
     "synthesis": {
-      "updated_at": "2026-12-19T04:39:55Z",
+      "updated_at": "2026-12-19T11:46:03Z",
       "disclaimer": "Educational research memory. Not investment advice.",
       "narrative": "As of 2026-12-19, the memory agent tracks 284 events across 5 entities (Musk, SPCX, Tesla, and related vehicles). Confirmed patterns: Debt travels across vehicles; Payday is the sale (TSLA); Debt print \u2260 equity exit. Emerging now: Infrastructure before supply step; Repeatable empire loop. SPCX last signal (2027-09-02): Goldman bridge maturity cliff (~$11.4B remaining). Musk ledger focus: TSLA Form 4 sales ~$40B cumulative; SPCX locked until 2027-06-16.",
       "recent_events": [
