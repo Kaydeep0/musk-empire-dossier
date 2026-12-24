@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T17:09:08Z",
+  "updated_at": "2026-12-24T22:40:02Z",
   "site_url": "https://kaydeep0.github.io/musk-empire-dossier/",
   "disclaimer": "Educational only. Not investment advice.",
   "latest_musk_filing": {
@@ -44,15 +44,15 @@
     },
     "market": {
       "ticker": "SPCX",
-      "price": 155.73,
+      "price": 155.15,
       "previous_close": 154.91,
-      "change_pct_1d": 0.53,
+      "change_pct_1d": 0.15,
       "ipo_price": 135.0,
-      "pct_vs_ipo": 15.35,
+      "pct_vs_ipo": 14.93,
       "ath_price": 171.92,
       "ath_date": "2026-10-06",
-      "pct_vs_ath": -9.42,
-      "as_of_utc": "2026-12-24T17:09:02Z",
+      "pct_vs_ath": -9.75,
+      "as_of_utc": "2026-12-24T22:39:57Z",
       "basis": "m",
       "source": "Yahoo Finance chart API (point-in-time; re-pull before citing)"
     },
@@ -114,13 +114,13 @@
     }
   },
   "portfolio": {
-    "as_of_utc": "2026-12-24T17:09:02Z",
+    "as_of_utc": "2026-12-24T22:39:57Z",
     "refresh_note": "Updated each sync (~30 min via GitHub Actions). Yahoo data is delayed, not tick-by-tick.",
-    "net_worth_proxy_usd_b": 1320.91,
+    "net_worth_proxy_usd_b": 1316.48,
     "components_usd_b": {
       "cash_realized_usd_b": 39.98,
-      "tesla_stake_usd_b": 280.17,
-      "spacex_stake_usd_b": 1000.76
+      "tesla_stake_usd_b": 279.4,
+      "spacex_stake_usd_b": 997.1
     },
     "holdings": [
       {
@@ -128,9 +128,9 @@
         "ticker": "TSLA",
         "kind": "public",
         "shares": 710000000,
-        "price": 394.61,
-        "change_pct_1d": 0.15,
-        "value_usd_b": 280.17,
+        "price": 393.52,
+        "change_pct_1d": -0.13,
+        "value_usd_b": 279.4,
         "basis": "b+m",
         "note": "Beneficial shares from Form 4 anchor x live price"
       },
@@ -140,10 +140,10 @@
         "kind": "public",
         "musk_econ_pct": 0.36,
         "implied_shares": 6426666666,
-        "price": 155.72,
-        "change_pct_1d": 0.52,
-        "pct_vs_ipo": 15.35,
-        "value_usd_b": 1000.76,
+        "price": 155.15,
+        "change_pct_1d": 0.15,
+        "pct_vs_ipo": 14.93,
+        "value_usd_b": 997.1,
         "value_at_ipo_usd_b": 867.6,
         "basis": "b+m",
         "note": "~36% econ x 17B total shares proxy at IPO"
@@ -1017,27 +1017,27 @@
     {
       "key": "musk",
       "tracked": 122,
-      "updated": "2026-12-24T17:06:56"
+      "updated": "2026-12-24T22:37:43"
     },
     {
       "key": "solarcity",
       "tracked": 66,
-      "updated": "2026-12-24T17:06:56"
+      "updated": "2026-12-24T22:37:49"
     },
     {
       "key": "spacex",
       "tracked": 71,
-      "updated": "2026-12-24T17:06:56"
+      "updated": "2026-12-24T22:37:52"
     },
     {
       "key": "tesla",
       "tracked": 146,
-      "updated": "2026-12-24T17:06:56"
+      "updated": "2026-12-24T22:37:44"
     },
     {
       "key": "twitter",
       "tracked": 38,
-      "updated": "2026-12-24T17:06:56"
+      "updated": "2026-12-24T22:37:47"
     }
   ],
   "registry": [
@@ -1670,7 +1670,7 @@
     }
   ],
   "timeseries": {
-    "updated_at": "2026-12-24T17:09:03Z",
+    "updated_at": "2026-12-24T22:39:58Z",
     "disclaimer": "Educational proxy. Yahoo daily + sync snapshots. Not investment advice.",
     "ipo_price": 135.0,
     "series": [
@@ -2606,13 +2606,13 @@
       },
       {
         "date": "2026-09-24",
-        "net_worth_b": 1259.66,
+        "sync_ts": "2026-09-24T21:25:30Z",
         "spcx": 148.03,
         "tsla": 377.94,
+        "net_worth_b": 1259.66,
         "spacex_stake_b": 951.34,
         "tesla_stake_b": 268.34,
-        "cash_b": 39.98,
-        "sync_ts": "2026-09-24T21:25:30Z"
+        "cash_b": 39.98
       },
       {
         "date": "2026-09-25",
@@ -3516,16 +3516,16 @@
       },
       {
         "date": "2026-12-24",
-        "net_worth_b": 1320.91,
-        "spcx": 155.72,
-        "tsla": 394.61,
-        "spacex_stake_b": 1000.76,
-        "tesla_stake_b": 280.17,
+        "net_worth_b": 1316.48,
+        "spcx": 155.15,
+        "tsla": 393.52,
+        "spacex_stake_b": 997.1,
+        "tesla_stake_b": 279.4,
         "cash_b": 39.98,
-        "sync_ts": "2026-12-24T17:09:02Z"
+        "sync_ts": "2026-12-24T22:39:57Z"
       }
     ],
-    "live_sync_count": 1026,
+    "live_sync_count": 1027,
     "annotations": {
       "catalysts": [
         {
@@ -3588,17 +3588,17 @@
     },
     "latest": {
       "date": "2026-12-24",
-      "net_worth_b": 1320.91,
-      "spcx": 155.72,
-      "tsla": 394.61,
-      "spacex_stake_b": 1000.76,
-      "tesla_stake_b": 280.17,
+      "net_worth_b": 1316.48,
+      "spcx": 155.15,
+      "tsla": 393.52,
+      "spacex_stake_b": 997.1,
+      "tesla_stake_b": 279.4,
       "cash_b": 39.98,
-      "sync_ts": "2026-12-24T17:09:02Z"
+      "sync_ts": "2026-12-24T22:39:57Z"
     }
   },
   "spacex_unlock_series": {
-    "updated_utc": "2026-12-24T17:09:03Z",
+    "updated_utc": "2026-12-24T22:39:58Z",
     "ticker": "SPCX",
     "ipo_price": 135.0,
     "ipo_date": "2026-06-13",
@@ -7284,10 +7284,10 @@
       },
       {
         "date": "2026-12-24",
-        "price": 155.72,
-        "volume": 33388345,
-        "pct_vs_ipo": 15.35,
-        "pct_vs_ath": -9.42,
+        "price": 155.15,
+        "volume": 44347471,
+        "pct_vs_ipo": 14.93,
+        "pct_vs_ath": -9.75,
         "ath_ref": 171.92,
         "float_pct": 15.0,
         "float_label": "Remainder 180-day lock-up release (est. cumulative float)",
@@ -7305,11 +7305,11 @@
     ]
   },
   "empire_memory": {
-    "updated_at": "2026-12-24T17:09:08Z",
+    "updated_at": "2026-12-24T22:40:02Z",
     "disclaimer": "Educational research memory. Not investment advice.",
     "site_url": "https://kaydeep0.github.io/musk-empire-dossier",
     "synthesis": {
-      "updated_at": "2026-12-24T17:09:08Z",
+      "updated_at": "2026-12-24T22:40:02Z",
       "disclaimer": "Educational research memory. Not investment advice.",
       "narrative": "As of 2026-12-24, the memory agent tracks 291 events across 5 entities (Musk, SPCX, Tesla, and related vehicles). Confirmed patterns: Debt travels across vehicles; Payday is the sale (TSLA); Debt print \u2260 equity exit. Emerging now: Infrastructure before supply step; Repeatable empire loop. SPCX last signal (2027-09-02): Goldman bridge maturity cliff (~$11.4B remaining). Musk ledger focus: TSLA Form 4 sales ~$40B cumulative; SPCX locked until 2027-06-16.",
       "recent_events": [
