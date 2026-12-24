@@ -24,7 +24,9 @@
         {
           "kind": "d+3",
           "due": "2026-12-24",
-          "sent": false
+          "sent": true,
+          "note": "[Musk] Follow-up (d+3): new 4 2026-12-21 after Insider transaction reported (Form 4). Insider transaction (buy/sell/exercise)",
+          "checked_at": "2026-12-24T00:05:10Z"
         },
         {
           "kind": "d+7",

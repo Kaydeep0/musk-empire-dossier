@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T18:53:39Z",
+  "updated_at": "2026-12-24T00:05:10Z",
   "site_url": "https://kaydeep0.github.io/musk-empire-dossier/",
   "disclaimer": "Educational only. Not investment advice.",
   "latest_musk_filing": {
@@ -44,15 +44,15 @@
     },
     "market": {
       "ticker": "SPCX",
-      "price": 157.15,
+      "price": 154.91,
       "previous_close": 151.77,
-      "change_pct_1d": 3.55,
+      "change_pct_1d": 2.07,
       "ipo_price": 135.0,
-      "pct_vs_ipo": 16.41,
+      "pct_vs_ipo": 14.75,
       "ath_price": 171.92,
       "ath_date": "2026-10-06",
-      "pct_vs_ath": -8.59,
-      "as_of_utc": "2026-12-23T18:53:33Z",
+      "pct_vs_ath": -9.89,
+      "as_of_utc": "2026-12-24T00:05:04Z",
       "basis": "m",
       "source": "Yahoo Finance chart API (point-in-time; re-pull before citing)"
     },
@@ -114,13 +114,13 @@
     }
   },
   "portfolio": {
-    "as_of_utc": "2026-12-23T18:53:33Z",
+    "as_of_utc": "2026-12-24T00:05:04Z",
     "refresh_note": "Updated each sync (~30 min via GitHub Actions). Yahoo data is delayed, not tick-by-tick.",
-    "net_worth_proxy_usd_b": 1329.26,
+    "net_worth_proxy_usd_b": 1315.28,
     "components_usd_b": {
       "cash_realized_usd_b": 39.98,
-      "tesla_stake_usd_b": 279.33,
-      "spacex_stake_usd_b": 1009.95
+      "tesla_stake_usd_b": 279.75,
+      "spacex_stake_usd_b": 995.55
     },
     "holdings": [
       {
@@ -128,9 +128,9 @@
         "ticker": "TSLA",
         "kind": "public",
         "shares": 710000000,
-        "price": 393.42,
-        "change_pct_1d": 0.48,
-        "value_usd_b": 279.33,
+        "price": 394.02,
+        "change_pct_1d": 0.63,
+        "value_usd_b": 279.75,
         "basis": "b+m",
         "note": "Beneficial shares from Form 4 anchor x live price"
       },
@@ -140,10 +140,10 @@
         "kind": "public",
         "musk_econ_pct": 0.36,
         "implied_shares": 6426666666,
-        "price": 157.15,
-        "change_pct_1d": 3.55,
-        "pct_vs_ipo": 16.41,
-        "value_usd_b": 1009.95,
+        "price": 154.91,
+        "change_pct_1d": 2.07,
+        "pct_vs_ipo": 14.75,
+        "value_usd_b": 995.55,
         "value_at_ipo_usd_b": 867.6,
         "basis": "b+m",
         "note": "~36% econ x 17B total shares proxy at IPO"
@@ -469,7 +469,7 @@
       "source": "SpaceX 8-K accession 0001628280-26-044489",
       "url": null,
       "accession": null,
-      "days_until": -184,
+      "days_until": -185,
       "status": "past",
       "context": {
         "what_it_is": "A pre-registered date for SpaceX from SEC docs or the dossier calendar.",
@@ -499,7 +499,7 @@
       "source": "SEC 8-K filed 2026-06-23",
       "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026044955/spcx-pricing8xk.htm",
       "accession": "0001628280-26-044955",
-      "days_until": -180,
+      "days_until": -181,
       "status": "past",
       "context": {
         "what_it_is": "The bond trade settles. Cash moves from buyers to the company. The notes become live debt on the balance sheet.",
@@ -532,7 +532,7 @@
       "source": "SPCX 424(b)(4) lock-up schedule; Spacexsec V5",
       "url": null,
       "accession": null,
-      "days_until": -125,
+      "days_until": -126,
       "status": "past",
       "context": {
         "what_it_is": "Shares that were restricted at IPO become free to trade. Tradable float expands; insiders and early holders may sell.",
@@ -565,7 +565,7 @@
       "source": "SPCX prospectus; distribution STRATEGY_360",
       "url": null,
       "accession": null,
-      "days_until": -112,
+      "days_until": -113,
       "status": "past",
       "context": {
         "what_it_is": "A contractual window tied to the Goldman bridge facility ends. Pricing or refi triggers tied to the stock price may no longer apply the same way.",
@@ -598,7 +598,7 @@
       "source": "SPCX 424(b)(4)",
       "url": null,
       "accession": null,
-      "days_until": -15,
+      "days_until": -16,
       "status": "past",
       "context": {
         "what_it_is": "Shares that were restricted at IPO become free to trade. Tradable float expands; insiders and early holders may sell.",
@@ -631,7 +631,7 @@
       "source": "SPCX lock-up schedule",
       "url": null,
       "accession": null,
-      "days_until": 175,
+      "days_until": 174,
       "status": "future",
       "context": {
         "what_it_is": "The largest Musk-linked SPCX lock-up tranche becomes eligible to sell. This is the biggest single supply step on the calendar.",
@@ -664,7 +664,7 @@
       "source": "data/debt_chain.csv; SPCX filings",
       "url": null,
       "accession": null,
-      "days_until": 253,
+      "days_until": 252,
       "status": "future",
       "context": {
         "what_it_is": "A large debt facility comes due or must be refinanced. This is a balance-sheet cliff, not a share unlock.",
@@ -1017,27 +1017,27 @@
     {
       "key": "musk",
       "tracked": 122,
-      "updated": "2026-12-23T18:51:39"
+      "updated": "2026-12-24T00:03:36"
     },
     {
       "key": "solarcity",
       "tracked": 66,
-      "updated": "2026-12-23T18:51:40"
+      "updated": "2026-12-24T00:03:37"
     },
     {
       "key": "spacex",
       "tracked": 71,
-      "updated": "2026-12-23T18:51:40"
+      "updated": "2026-12-24T00:03:37"
     },
     {
       "key": "tesla",
       "tracked": 146,
-      "updated": "2026-12-23T18:51:39"
+      "updated": "2026-12-24T00:03:36"
     },
     {
       "key": "twitter",
       "tracked": 38,
-      "updated": "2026-12-23T18:51:39"
+      "updated": "2026-12-24T00:03:36"
     }
   ],
   "registry": [
@@ -1587,32 +1587,6 @@
       }
     },
     {
-      "entity": "Tesla Inc",
-      "form": "DEFA14A",
-      "filing_date": "2026-11-09",
-      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000110465926124575/tm267596d11_defa14a.htm",
-      "accession": "0001104659-26-124575",
-      "dossier_url": "https://kaydeep0.github.io/musk-empire-dossier",
-      "github_url": "https://github.com/kaydeep0/musk-empire-dossier",
-      "generated_utc": "2026-11-10T04:00:04Z",
-      "summary": "Material event (DEFA14A)",
-      "engineer": "Read the exhibit for operational detail (contracts, launches, compute). 8-K body is often legal wrapper; Exhibit 99.1 carries the substance.",
-      "trader": "Map filing to next dated catalyst on the calendar before sizing risk.\nNext dated supply/demand events on our calendar:\n  \u2022 2026-12-08: Remainder lock-up release (180-day customary expiry)\n  \u2022 2027-06-16: Musk block unlock (~6.4B shares, largest tranche)\n  \u2022 2027-09-02: Goldman bridge maturity cliff (~$11.4B remaining)",
-      "cfa": "Treat as corporate finance or governance signal until quantified in financials.",
-      "elon": "Issuer filing: affects TSLA capital structure and governance, not necessarily Musk's personal sales today. Cross-check CIK 1494730 Form 4 stream for his moves.",
-      "supply_demand": "Demand vs supply (what actually moves the stock):\n\u2022 Re-read for explicit share count, ATM, secondary, or lock-up language.",
-      "facts": {
-        "headline": "Material event (DEFA14A)",
-        "items": [],
-        "tranches": [],
-        "total_offering_b": null,
-        "use_of_proceeds": "",
-        "settlement": "",
-        "has_bridge_repay": false,
-        "has_cash_disclosure": false
-      }
-    },
-    {
       "entity": "Elon Musk (CIK 1494730)",
       "form": "4",
       "filing_date": "2026-06-17",
@@ -1667,10 +1641,42 @@
         "has_bridge_repay": false,
         "has_cash_disclosure": false
       }
+    },
+    {
+      "entity": "Tesla Inc",
+      "form": "8-K",
+      "filing_date": "2026-09-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026063820/tsla-20260929.htm",
+      "accession": "0001628280-26-063820",
+      "dossier_url": "https://kaydeep0.github.io/musk-empire-dossier",
+      "github_url": "https://github.com/kaydeep0/musk-empire-dossier",
+      "generated_utc": "2026-09-29T22:04:29Z",
+      "summary": "Material event (8-K)\nKey size disclosed: ~$20.0B\nUse of proceeds: Use of Proceeds and Pricing The proceeds of loans under the Facilities, and letters of credit issued under the Five-Year Revolving Facility, may be used for general corporate purposes or for any other purpose not otherwise prohibited by the applicable Credit Agreement.\nItems filed: Item 1: 01 Entry Into a Material Definitive Agreement; Item 1: 02 Termination of a Material Definitive Agreement; Item 2: 03 Creation of a Direct Financial Obligation or an Obligation Under an Off-Balance Sheet Arrangement of a Registrant",
+      "engineer": "Read the exhibit for operational detail (contracts, launches, compute). 8-K body is often legal wrapper; Exhibit 99.1 carries the substance.",
+      "trader": "Map filing to next dated catalyst on the calendar before sizing risk.\nNext dated supply/demand events on our calendar:\n  \u2022 2026-12-08: Remainder lock-up release (180-day customary expiry)\n  \u2022 2027-06-16: Musk block unlock (~6.4B shares, largest tranche)\n  \u2022 2027-09-02: Goldman bridge maturity cliff (~$11.4B remaining)",
+      "cfa": "Treat as corporate finance or governance signal until quantified in financials.",
+      "elon": "Issuer filing: affects TSLA capital structure and governance, not necessarily Musk's personal sales today. Cross-check CIK 1494730 Form 4 stream for his moves.",
+      "supply_demand": "Demand vs supply (what actually moves the stock):\n\u2022 Re-read for explicit share count, ATM, secondary, or lock-up language.",
+      "facts": {
+        "headline": "Material event (8-K)",
+        "items": [
+          "Item 1: 01 Entry Into a Material Definitive Agreement",
+          "Item 1: 02 Termination of a Material Definitive Agreement",
+          "Item 2: 03 Creation of a Direct Financial Obligation or an Obligation Under an Off-Balance Sheet Arrangement of a Registrant",
+          "Item 1: 01 above is incorporated herein by reference",
+          "Item 9: 01 Financial Statements and Exhibits"
+        ],
+        "tranches": [],
+        "total_offering_b": 20.0,
+        "use_of_proceeds": "Use of Proceeds and Pricing The proceeds of loans under the Facilities, and letters of credit issued under the Five-Year Revolving Facility, may be used for general corporate purposes or for any other purpose not otherwise prohibited by the applicable Credit Agreement.",
+        "settlement": "",
+        "has_bridge_repay": false,
+        "has_cash_disclosure": false
+      }
     }
   ],
   "timeseries": {
-    "updated_at": "2026-12-23T18:53:34Z",
+    "updated_at": "2026-12-24T00:05:04Z",
     "disclaimer": "Educational proxy. Yahoo daily + sync snapshots. Not investment advice.",
     "ipo_price": 135.0,
     "series": [
@@ -2596,13 +2602,13 @@
       },
       {
         "date": "2026-09-23",
-        "net_worth_b": 1263.33,
+        "sync_ts": "2026-09-23T22:56:39Z",
         "spcx": 148.36,
         "tsla": 380.12,
+        "net_worth_b": 1263.33,
         "spacex_stake_b": 953.46,
         "tesla_stake_b": 269.89,
-        "cash_b": 39.98,
-        "sync_ts": "2026-09-23T22:56:39Z"
+        "cash_b": 39.98
       },
       {
         "date": "2026-09-24",
@@ -3513,9 +3519,19 @@
         "tesla_stake_b": 279.33,
         "cash_b": 39.98,
         "sync_ts": "2026-12-23T18:53:33Z"
+      },
+      {
+        "date": "2026-12-24",
+        "sync_ts": "2026-12-24T00:05:04Z",
+        "spcx": 154.91,
+        "tsla": 394.02,
+        "net_worth_b": 1315.28,
+        "spacex_stake_b": 995.55,
+        "tesla_stake_b": 279.75,
+        "cash_b": 39.98
       }
     ],
-    "live_sync_count": 1023,
+    "live_sync_count": 1024,
     "annotations": {
       "catalysts": [
         {
@@ -3577,18 +3593,18 @@
       ]
     },
     "latest": {
-      "date": "2026-12-23",
-      "net_worth_b": 1329.26,
-      "spcx": 157.15,
-      "tsla": 393.42,
-      "spacex_stake_b": 1009.95,
-      "tesla_stake_b": 279.33,
-      "cash_b": 39.98,
-      "sync_ts": "2026-12-23T18:53:33Z"
+      "date": "2026-12-24",
+      "sync_ts": "2026-12-24T00:05:04Z",
+      "spcx": 154.91,
+      "tsla": 394.02,
+      "net_worth_b": 1315.28,
+      "spacex_stake_b": 995.55,
+      "tesla_stake_b": 279.75,
+      "cash_b": 39.98
     }
   },
   "spacex_unlock_series": {
-    "updated_utc": "2026-12-23T18:53:34Z",
+    "updated_utc": "2026-12-24T00:05:05Z",
     "ticker": "SPCX",
     "ipo_price": 135.0,
     "ipo_date": "2026-06-13",
@@ -7254,8 +7270,8 @@
       },
       {
         "date": "2026-12-23",
-        "price": 157.15,
-        "volume": 80438910,
+        "price": 157.16,
+        "volume": 80442060,
         "pct_vs_ipo": 16.41,
         "pct_vs_ath": -8.59,
         "ath_ref": 171.92,
@@ -7271,17 +7287,37 @@
         "sec_event_count": 0,
         "sec_events": [],
         "sec_headline": null
+      },
+      {
+        "date": "2026-12-24",
+        "price": 154.91,
+        "volume": 112134798,
+        "pct_vs_ipo": 14.75,
+        "pct_vs_ath": -9.89,
+        "ath_ref": 171.92,
+        "float_pct": 15.0,
+        "float_label": "Remainder 180-day lock-up release (est. cumulative float)",
+        "float_step_date": "2026-12-08",
+        "float_estimate": true,
+        "next_unlock_date": "2027-06-16",
+        "next_unlock_label": "Musk block unlock (~6.4B shares, largest tranche; est. cumulative)",
+        "next_unlock_float_pct": 42.0,
+        "days_to_next_unlock": 174,
+        "inventory_freeing_today": false,
+        "sec_event_count": 0,
+        "sec_events": [],
+        "sec_headline": null
       }
     ]
   },
   "empire_memory": {
-    "updated_at": "2026-12-23T18:53:39Z",
+    "updated_at": "2026-12-24T00:05:10Z",
     "disclaimer": "Educational research memory. Not investment advice.",
     "site_url": "https://kaydeep0.github.io/musk-empire-dossier",
     "synthesis": {
-      "updated_at": "2026-12-23T18:53:39Z",
+      "updated_at": "2026-12-24T00:05:10Z",
       "disclaimer": "Educational research memory. Not investment advice.",
-      "narrative": "As of 2026-12-23, the memory agent tracks 290 events across 5 entities (Musk, SPCX, Tesla, and related vehicles). Confirmed patterns: Debt travels across vehicles; Payday is the sale (TSLA); Debt print \u2260 equity exit. Emerging now: Infrastructure before supply step; Repeatable empire loop. SPCX last signal (2027-09-02): Goldman bridge maturity cliff (~$11.4B remaining). Musk ledger focus: TSLA Form 4 sales ~$40B cumulative; SPCX locked until 2027-06-16.",
+      "narrative": "As of 2026-12-24, the memory agent tracks 291 events across 5 entities (Musk, SPCX, Tesla, and related vehicles). Confirmed patterns: Debt travels across vehicles; Payday is the sale (TSLA); Debt print \u2260 equity exit. Emerging now: Infrastructure before supply step; Repeatable empire loop. SPCX last signal (2027-09-02): Goldman bridge maturity cliff (~$11.4B remaining). Musk ledger focus: TSLA Form 4 sales ~$40B cumulative; SPCX locked until 2027-06-16.",
       "recent_events": [
         {
           "date": "2027-09-02",
@@ -7320,6 +7356,12 @@
           "type": "form4_aggregate"
         },
         {
+          "date": "2026-12-24",
+          "entity": "Portfolio proxy",
+          "headline": "SPCX $154.91 TSLA $394.02 NW $1315.28B",
+          "type": "market_sync"
+        },
+        {
           "date": "2026-12-23",
           "entity": "Portfolio proxy",
           "headline": "SPCX $151.77 TSLA $391.54 NW $1293.35B",
@@ -7348,17 +7390,11 @@
           "entity": "Elon Musk (reporting person)",
           "headline": "Insider transaction (buy/sell/exercise)",
           "type": "sec_alert"
-        },
-        {
-          "date": "2026-12-20",
-          "entity": "Portfolio proxy",
-          "headline": "SPCX $154.0 TSLA $393.33 NW $1308.95B",
-          "type": "market_sync"
         }
       ],
       "pattern_count": 5,
       "entity_count": 5,
-      "event_count": 290
+      "event_count": 291
     },
     "patterns": [
       {
@@ -7689,6 +7725,18 @@
           "H2",
           "insider_sale",
           "tesla"
+        ]
+      },
+      {
+        "date": "2026-12-24",
+        "entity_key": "portfolio",
+        "entity": "Portfolio proxy",
+        "type": "market_sync",
+        "headline": "SPCX $154.91 TSLA $394.02 NW $1315.28B",
+        "url": null,
+        "tags": [
+          "market",
+          "timeseries"
         ]
       },
       {
@@ -8540,19 +8588,6 @@
         "tags": [
           "market",
           "timeseries"
-        ]
-      },
-      {
-        "date": "2026-11-09",
-        "entity_key": "tesla",
-        "entity": "Tesla Inc",
-        "type": "filing_brief",
-        "headline": "Material event (DEFA14A)",
-        "url": "https://www.sec.gov/Archives/edgar/data/1318605/000110465926124575/tm267596d11_defa14a.htm",
-        "tags": [
-          "debt_refi",
-          "insider_trade",
-          "supply"
         ]
       }
     ]
