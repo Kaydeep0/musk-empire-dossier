@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-24T08:33:55Z",
+  "updated_utc": "2026-12-24T17:09:09Z",
   "ticker": "SPCX",
   "ipo_price": 135.0,
   "ipo_date": "2026-06-13",
@@ -3685,10 +3685,10 @@
     },
     {
       "date": "2026-12-24",
-      "price": 154.91,
-      "volume": 112392400,
-      "pct_vs_ipo": 14.75,
-      "pct_vs_ath": -9.89,
+      "price": 155.76,
+      "volume": 33394686,
+      "pct_vs_ipo": 15.38,
+      "pct_vs_ath": -9.4,
       "ath_ref": 171.92,
       "float_pct": 15.0,
       "float_label": "Remainder 180-day lock-up release (est. cumulative float)",
