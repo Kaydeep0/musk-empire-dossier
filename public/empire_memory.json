@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-24T22:40:02Z",
+  "updated_at": "2026-12-25T05:25:19Z",
   "disclaimer": "Educational research memory. Not investment advice.",
   "site_url": "https://kaydeep0.github.io/musk-empire-dossier",
   "synthesis": {
-    "updated_at": "2026-12-24T22:40:02Z",
+    "updated_at": "2026-12-25T05:25:19Z",
     "disclaimer": "Educational research memory. Not investment advice.",
-    "narrative": "As of 2026-12-24, the memory agent tracks 291 events across 5 entities (Musk, SPCX, Tesla, and related vehicles). Confirmed patterns: Debt travels across vehicles; Payday is the sale (TSLA); Debt print \u2260 equity exit. Emerging now: Infrastructure before supply step; Repeatable empire loop. SPCX last signal (2027-09-02): Goldman bridge maturity cliff (~$11.4B remaining). Musk ledger focus: TSLA Form 4 sales ~$40B cumulative; SPCX locked until 2027-06-16.",
+    "narrative": "As of 2026-12-25, the memory agent tracks 292 events across 5 entities (Musk, SPCX, Tesla, and related vehicles). Confirmed patterns: Debt travels across vehicles; Payday is the sale (TSLA); Debt print \u2260 equity exit. Emerging now: Infrastructure before supply step; Repeatable empire loop. SPCX last signal (2027-09-02): Goldman bridge maturity cliff (~$11.4B remaining). Musk ledger focus: TSLA Form 4 sales ~$40B cumulative; SPCX locked until 2027-06-16.",
     "recent_events": [
       {
         "date": "2027-09-02",
@@ -44,6 +44,12 @@
         "type": "form4_aggregate"
       },
       {
+        "date": "2026-12-25",
+        "entity": "Portfolio proxy",
+        "headline": "SPCX $155.15 TSLA $393.52 NW $1316.48B",
+        "type": "market_sync"
+      },
+      {
         "date": "2026-12-24",
         "entity": "Portfolio proxy",
         "headline": "SPCX $154.91 TSLA $394.02 NW $1315.28B",
@@ -72,17 +78,11 @@
         "entity": "Elon Musk (reporting person)",
         "headline": "Insider transaction reported (Form 4)",
         "type": "filing_brief"
-      },
-      {
-        "date": "2026-12-21",
-        "entity": "Elon Musk (reporting person)",
-        "headline": "Insider transaction (buy/sell/exercise)",
-        "type": "sec_alert"
       }
     ],
     "pattern_count": 5,
     "entity_count": 5,
-    "event_count": 291
+    "event_count": 292
   },
   "patterns": [
     {
@@ -413,6 +413,18 @@
         "H2",
         "insider_sale",
         "tesla"
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "entity_key": "portfolio",
+      "entity": "Portfolio proxy",
+      "type": "market_sync",
+      "headline": "SPCX $155.15 TSLA $393.52 NW $1316.48B",
+      "url": null,
+      "tags": [
+        "market",
+        "timeseries"
       ]
     },
     {
@@ -1260,18 +1272,6 @@
       "entity": "Portfolio proxy",
       "type": "market_sync",
       "headline": "SPCX $142.07 TSLA $378.05 NW $1221.44B",
-      "url": null,
-      "tags": [
-        "market",
-        "timeseries"
-      ]
-    },
-    {
-      "date": "2026-11-09",
-      "entity_key": "portfolio",
-      "entity": "Portfolio proxy",
-      "type": "market_sync",
-      "headline": "SPCX $134.27 TSLA $358.22 NW $1157.23B",
       "url": null,
       "tags": [
         "market",
