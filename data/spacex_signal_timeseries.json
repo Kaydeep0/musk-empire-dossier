@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-29T00:37:33Z",
+  "updated_utc": "2026-12-29T09:19:11Z",
   "ticker": "SPCX",
   "ipo_price": 135.0,
   "ipo_date": "2026-06-13",
@@ -3786,7 +3786,7 @@
     {
       "date": "2026-12-29",
       "price": 154.47,
-      "volume": 59243963,
+      "volume": 62560000,
       "pct_vs_ipo": 14.42,
       "pct_vs_ath": -10.15,
       "ath_ref": 171.92,
