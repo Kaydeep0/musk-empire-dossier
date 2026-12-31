@@ -23,8 +23,8 @@ TSLA Form 4 sales are the active personal liquidity channel (~$40B cumulative in
 SPCX economic stake is still gated by lock-ups.
 
 Source:
-Elon Musk (reporting person) | 4 | 2026-12-21
-https://www.sec.gov/Archives/edgar/data/1494730/000110465926139807/xslF345X06/tm2632362-1_4seq1.xml
+Elon Musk (reporting person) | 4 | 2026-12-30
+https://www.sec.gov/Archives/edgar/data/1494730/000110465926141783/xslF345X06/tm2632913-1_4seq1.xml
 
 Dossier: https://kaydeep0.github.io/musk-empire-dossier/
 

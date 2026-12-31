@@ -16,7 +16,7 @@
         "lock-up adjacent sales"
       ]
     },
-    "event_count": 9,
+    "event_count": 10,
     "last_event_date": "2026-12-31",
     "last_event_summary": "TSLA open-market sales 2026: 1 trades, $0.00B",
     "themes": [
@@ -34,18 +34,18 @@
       },
       {
         "tag": "debt_refi",
-        "count": 2
+        "count": 3
       },
       {
         "tag": "insider_trade",
-        "count": 2
+        "count": 3
       },
       {
         "tag": "supply",
-        "count": 2
+        "count": 3
       }
     ],
-    "updated": "2026-12-31T02:22:28Z"
+    "updated": "2026-12-31T12:02:14Z"
   },
   "tesla": {
     "key": "tesla",
@@ -81,7 +81,7 @@
         "count": 25
       }
     ],
-    "updated": "2026-12-31T02:22:28Z"
+    "updated": "2026-12-31T12:02:14Z"
   },
   "twitter": {
     "key": "twitter",
@@ -110,7 +110,7 @@
         "count": 3
       }
     ],
-    "updated": "2026-12-31T02:22:28Z"
+    "updated": "2026-12-31T12:02:14Z"
   },
   "solarcity": {
     "key": "solarcity",
@@ -127,7 +127,7 @@
     "last_event_date": null,
     "last_event_summary": null,
     "themes": [],
-    "updated": "2026-12-31T02:22:28Z"
+    "updated": "2026-12-31T12:02:14Z"
   },
   "spacex": {
     "key": "spacex",
@@ -184,6 +184,6 @@
         "count": 2
       }
     ],
-    "updated": "2026-12-31T02:22:28Z"
+    "updated": "2026-12-31T12:02:14Z"
   }
 }
