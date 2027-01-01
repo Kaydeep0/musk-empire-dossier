@@ -1,6 +1,6 @@
 # Live changelog
 
-**Last rebuilt:** 2026-12-31T20:50:48Z (UTC)
+**Last rebuilt:** 2027-01-01T02:33:55Z (UTC)
 
 - Latest Musk filing: [Form 4 2026-12-30](https://www.sec.gov/Archives/edgar/data/1494730/000110465926141783/xslF345X06/tm2632913-1_4seq1.xml)
 
